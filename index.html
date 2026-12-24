@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEEF Icons — 66 free open-source line icons</title>
+<meta name="description" content="SEEF Icons is a free set of 66 hand-crafted line icons on a 20×20 grid with one stroke weight. Copy SVG or JSX, download, customise size, stroke, colour and background. MIT licensed, no dependencies. By Sarfarazahmad.">
+<meta name="author" content="Sarfarazahmad">
+<meta name="theme-color" content="#18181B">
+<link rel="canonical" href="https://sarfaraz-ahmad-sa.github.io/seeficons/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SEEF Icons">
+<meta property="og:url" content="https://sarfaraz-ahmad-sa.github.io/seeficons/">
+<meta property="og:title" content="SEEF Icons — 66 free open-source line icons">
+<meta property="og:description" content="One calm grid. 66 hand-crafted line icons. Copy SVG or JSX, download, customise size, stroke and colour. Free, MIT, zero dependencies.">
+<meta property="og:image" content="https://sarfaraz-ahmad-sa.github.io/seeficons/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SEEF Icons — 66 free open-source line icons">
+<meta name="twitter:description" content="66 hand-crafted line icons on a 20×20 grid. Copy SVG or JSX, download, customise. Free & MIT.">
+<meta name="twitter:image" content="https://sarfaraz-ahmad-sa.github.io/seeficons/og-card.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "SEEF Icons",
+  "description": "A free set of 66 hand-crafted line icons on a 20x20 grid with one stroke weight, for interfaces.",
+  "url": "https://sarfaraz-ahmad-sa.github.io/seeficons/",
+  "codeRepository": "https://github.com/sarfaraz-ahmad-sa/seeficons",
+  "license": "https://opensource.org/license/mit",
+  "isAccessibleForFree": true,
+  "author": { "@type": "Person", "name": "Sarfarazahmad", "url": "https://github.com/sarfaraz-ahmad-sa" }
+}
+</script>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>
+:root{
+  --bg:#F7F6F3; --surface:#FFFFFF; --ink:#18181B; --ink-2:#3F3F46; --muted:#71717A; --faint:#A1A1AA;
+  --line:#E4E4E7; --line-2:#D4D4D8; --inset:#F4F4F5;
+  --blue:#2B7FFF; --blue-dark:#1D6BF0; --blue-soft:#EAF3FF; --green:#16A34A; --green-soft:#ECFDF3;
+  --r:16px; --sh:0 1px 2px rgba(24,24,27,.05),0 1px 3px rgba(24,24,27,.05);
+  --sh-lg:0 24px 60px -22px rgba(24,24,27,.28),0 10px 24px -14px rgba(24,24,27,.16);
+  --font:"Instrument Sans","Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+.wrap{width:min(1240px,calc(100% - 32px));margin:0 auto}
+/* header */
+.topbar{position:sticky;top:0;z-index:30;background:rgba(250,250,250,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:750;letter-spacing:-.03em;font-size:19px}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:var(--ink);display:grid;place-items:center;flex:0 0 auto;box-shadow:var(--sh);color:#FAFAFA}
+.logo .mark svg{width:20px;height:20px}
+.logo em{font-style:normal;color:var(--blue)}
+.logo small{font-size:11px;font-weight:500;color:var(--muted);letter-spacing:.01em;margin-left:2px}
+.nav .links{display:flex;gap:4px;margin-left:auto;align-items:center}
+.nav .links a{padding:7px 11px;border-radius:9px;text-decoration:none;font-size:13.5px;font-weight:550;color:var(--ink-2)}
+.nav .links a:hover{background:var(--inset);color:var(--ink)}
+.nav .links a.gh{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line-2);background:var(--surface);box-shadow:var(--sh);margin-left:6px}
+@media(max-width:640px){.nav .links a:not(.gh){display:none}.logo small{display:none}}
+/* hero */
+.hero{padding:58px 0 20px;text-align:center;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(24,24,27,.055) 1px,transparent 1px);background-size:22px 22px;mask-image:radial-gradient(closest-side at 50% 40%,#000 30%,transparent 100%);pointer-events:none}
+.hero .wrap{position:relative}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:12.5px;font-weight:600;color:var(--ink-2);box-shadow:var(--sh)}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px var(--green-soft)}
+.hero h1{font-size:clamp(36px,5.4vw,66px);line-height:1.02;letter-spacing:-.045em;font-weight:760;margin:20px auto 14px;max-width:900px}
+.hero h1 span{color:var(--blue)}
+.hero p.lede{font-size:clamp(15.5px,1.7vw,18px);color:var(--muted);max-width:680px;margin:0 auto}
+.hero-icons{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.hero-icons .hi{width:46px;height:46px;border-radius:12px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--sh);display:grid;place-items:center;color:var(--ink);transition:transform .2s ease,border-color .2s ease,color .2s ease}
+.hero-icons .hi:nth-child(3n){color:var(--blue);border-color:#BFD9FF}
+.hero-icons .hi:hover{transform:translateY(-3px);border-color:var(--line-2)}
+.hero-icons .hi svg{width:23px;height:23px}
+/* gallery layout */
+.gallery{padding:34px 0 20px}
+.controls{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);padding:16px;display:grid;gap:14px;position:sticky;top:74px;z-index:15}
+.row-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.search-box{position:relative;flex:1 1 280px;min-width:220px}
+.search-box svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--faint);pointer-events:none}
+.search-box input{width:100%;border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 58px 10px 36px;font-size:14px;color:var(--ink);outline:none;transition:border-color .15s ease,box-shadow .15s ease}
+.search-box input:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(43,127,255,.16)}
+.search-box kbd{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-family:inherit;font-size:11px;font-weight:600;color:var(--faint);border:1px solid var(--line);background:var(--inset);border-radius:6px;padding:2px 6px;pointer-events:none}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 13px;font-size:12.5px;font-weight:600;color:var(--ink-2);cursor:pointer;transition:background .15s ease,color .15s ease,border-color .15s ease;display:inline-flex;align-items:center;gap:6px}
+.chip:hover{background:var(--inset);color:var(--ink)}
+.chip .cnt{font-size:11px;font-weight:600;color:var(--faint)}
+.chip.is-on{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip.is-on .cnt{color:#A1A1AA}
+.count{margin-left:auto;font-size:12.5px;color:var(--muted);font-weight:550;white-space:nowrap}
+.row-opts{display:flex;gap:18px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);padding-top:12px}
+.opt{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:600;color:var(--ink-2)}
+.opt input[type=range]{width:96px;accent-color:var(--blue);cursor:pointer}
+.opt output{display:inline-block;min-width:34px;text-align:right;font-weight:650;color:var(--ink);font-size:12px;font-variant-numeric:tabular-nums}
+.swatches{display:flex;gap:6px;align-items:center}
+.sw{width:24px;height:24px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line-2);cursor:pointer;padding:0;position:relative;transition:transform .15s ease,box-shadow .15s ease}
+.sw:hover{transform:scale(1.08)}
+.sw.is-on{box-shadow:0 0 0 2px var(--blue)}
+.sw.current{background:conic-gradient(from 0deg,#18181B 0 50%,#fff 50% 100%);color:#18181B}
+.seg{display:inline-flex;background:var(--inset);border:1px solid var(--line);border-radius:9px;padding:2px}
+.seg button{border:0;background:transparent;padding:5px 10px;border-radius:7px;font-size:12px;font-weight:600;color:var(--muted);cursor:pointer}
+.seg button.is-on{background:var(--surface);color:var(--ink);box-shadow:var(--sh)}
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(152px,1fr));gap:12px;margin-top:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--sh);transition:box-shadow .2s ease,border-color .2s ease,transform .2s ease;display:flex;flex-direction:column}
+.card:hover{box-shadow:0 12px 28px -16px rgba(24,24,27,.26);border-color:var(--line-2);transform:translateY(-2px)}
+.card.is-dark .preview{background:#18181B;color:#FAFAFA}
+.card.is-dark .preview:hover{background:#27272A}
+.preview{border:0;border-bottom:1px solid var(--line);background:#fff;color:#18181B;height:112px;display:flex;align-items:center;justify-content:center;cursor:pointer;width:100%;padding:0;transition:background .15s ease,color .15s ease}
+.preview:hover{background:#F8FAFC}
+.preview svg{display:block;transition:transform .18s ease}
+.preview:hover svg{transform:scale(1.08)}
+.meta{display:flex;align-items:center;gap:6px;padding:9px 9px 9px 12px}
+.meta .name{font-size:12.5px;font-weight:600;color:var(--ink-2);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;min-width:0}
+.icon-btn{width:28px;height:28px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--muted);display:grid;place-items:center;cursor:pointer;padding:0;flex:0 0 auto;transition:background .15s ease,color .15s ease,border-color .15s ease}
+.icon-btn:hover{background:var(--blue-soft);border-color:#BFD9FF;color:var(--blue-dark)}
+.icon-btn svg{width:14px;height:14px}
+.empty{grid-column:1/-1;text-align:center;padding:56px 20px;background:var(--surface);border:1px dashed var(--line-2);border-radius:var(--r);color:var(--muted)}
+.empty strong{display:block;color:var(--ink);font-size:16px;margin-bottom:6px}
+/* code panel */
+.usage{padding:46px 0 0}
+.sec-head{text-align:center;max-width:680px;margin:0 auto 24px}
+.kicker{font-size:11.5px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-dark);margin:0 0 8px}
+.sec-head h2{font-size:clamp(24px,3vw,36px);letter-spacing:-.03em;line-height:1.12;margin:0 0 10px;font-weight:740}
+.sec-head p{margin:0;color:var(--muted);font-size:15px}
+.code-card{background:#0F0F12;border:1px solid #27272A;border-radius:18px;box-shadow:var(--sh-lg);overflow:hidden;max-width:980px;margin:0 auto}
+.code-top{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #27272A;flex-wrap:wrap}
+.code-top .dots{display:flex;gap:6px;margin-right:4px}
+.code-top .dots i{width:10px;height:10px;border-radius:50%;background:#3F3F46;display:block}
+.code-top .tabs{display:flex;gap:4px;background:#18181B;border:1px solid #27272A;border-radius:9px;padding:3px}
+.code-top .tabs button{border:0;background:transparent;color:#A1A1AA;font-size:12px;font-weight:600;padding:5px 11px;border-radius:7px;cursor:pointer}
+.code-top .tabs button.is-on{background:#27272A;color:#FAFAFA}
+.code-top .cur{margin-left:auto;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;color:#A1A1AA}
+.code-top .cur b{color:#5AA2FF;font-weight:600}
+.copy-code{margin-left:6px;border:1px solid #3F3F46;background:#27272A;color:#FAFAFA;border-radius:8px;padding:5px 11px;font-size:12px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.copy-code:hover{background:#3F3F46}
+.copy-code svg{width:13px;height:13px}
+.code-card pre{margin:0;padding:20px 22px;overflow:auto;color:#E4E4E7;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.8px;line-height:1.65;tab-size:2}
+.code-card pre .tag{color:#7DD3FC}
+.code-card pre .attr{color:#FCD34D}
+.code-card pre .str{color:#86EFAC}
+.code-card pre .cm{color:#71717A}
+.hint{text-align:center;font-size:12.5px;color:var(--muted);margin-top:12px}
+.hint kbd{border:1px solid var(--line);background:var(--surface);border-radius:5px;padding:1px 5px;font-family:inherit;font-size:11px;font-weight:600}
+/* features strip */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:46px}
+@media(max-width:860px){.why{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.why{grid-template-columns:1fr}}
+.why .w{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--sh)}
+.why .w .wi{width:34px;height:34px;border-radius:9px;background:var(--blue-soft);color:var(--blue-dark);display:grid;place-items:center;margin-bottom:12px}
+.why .w .wi svg{width:18px;height:18px}
+.why .w b{display:block;font-size:14px;font-weight:680;letter-spacing:-.01em;margin-bottom:4px}
+.why .w span{font-size:12.8px;color:var(--muted);line-height:1.5;display:block}
+/* footer */
+footer{margin-top:52px;border-top:1px solid var(--line);background:var(--surface);padding:26px 0 34px;color:var(--muted);font-size:13px}
+footer .row{display:flex;gap:16px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+footer .brandline{display:flex;align-items:center;gap:9px;color:var(--ink-2);font-weight:600}
+footer .brandline .mark{width:24px;height:24px;border-radius:7px;background:var(--ink);display:grid;place-items:center;color:#FAFAFA}
+footer .brandline .mark svg{width:14px;height:14px}
+footer a{color:var(--ink-2);text-decoration:none;font-weight:550}
+footer a:hover{text-decoration:underline}
+footer .small{font-size:12px;color:var(--muted);margin-top:12px;line-height:1.6}
+footer .small strong{color:var(--ink-2)}
+/* toast */
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:10px 16px;border-radius:11px;font-size:13px;font-weight:550;box-shadow:var(--sh-lg);opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:60;white-space:nowrap}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important}}
+@media(max-width:640px){.controls{position:static}.count{width:100%;margin-left:0}.row-opts{gap:12px}.opt input[type=range]{width:78px}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="logo" href="#">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="5.6" height="5.6" rx="1.6"/><rect x="10.9" y="3.5" width="5.6" height="5.6" rx="1.6"/><rect x="3.5" y="10.9" width="5.6" height="5.6" rx="1.6"/><rect x="10.9" y="10.9" width="5.6" height="5.6" rx="1.6"/></svg>
+      </span>
+      <span>SEEF<em> Icons</em></span>
+      <small>by Sarfarazahmad</small>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#icons">Browse icons</a>
+      <a href="#usage">Usage</a>
+      <a href="#why">Why</a>
+      <a class="gh" href="https://github.com/sarfaraz-ahmad-sa/seeficons" target="_blank" rel="noopener" aria-label="View source on GitHub">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2.17c-3.2.7-3.88-1.36-3.88-1.36-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.78 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.07.78 2.15v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+        <span>GitHub</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <span class="pill"><i></i> 66 icons · MIT licence · 0 dependencies</span>
+    <h1>One calm grid.<br><span>66 line icons</span> ready to use.</h1>
+    <p class="lede">A hand-crafted icon set built on a 20×20 grid with one stroke weight and no fills. Copy SVG or JSX, download, or tune size, stroke, colour and background right here.</p>
+    <div class="hero-icons" id="heroIcons" aria-hidden="true"></div>
+  </section>
+
+  <section class="wrap gallery" id="icons">
+    <div class="controls">
+      <div class="row-top">
+        <div class="search-box">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="5.2"/><path d="M13 13l4 4"/></svg>
+          <input type="text" id="search" placeholder="Search icons — try crane? no, try 'money', 'user', 'arrow'…" aria-label="Search icons" autocomplete="off" spellcheck="false">
+          <kbd>/</kbd>
+        </div>
+        <div class="chips" id="chips" role="tablist" aria-label="Icon categories"></div>
+        <div class="count" id="count">66 icons</div>
+      </div>
+      <div class="row-opts">
+        <label class="opt">Size <input type="range" id="sizeRange" min="14" max="48" step="1" value="24"><output id="sizeOut">24px</output></label>
+        <label class="opt">Stroke <input type="range" id="strokeRange" min="1" max="2.4" step="0.1" value="1.5"><output id="strokeOut">1.5</output></label>
+        <div class="opt">Colour <div class="swatches" id="swatches" role="group" aria-label="Icon colour"></div></div>
+        <div class="opt">Preview <div class="seg" id="bgSeg" role="group" aria-label="Preview background"><button type="button" data-bg="light" class="is-on">Light</button><button type="button" data-bg="dark">Dark</button></div></div>
+      </div>
+    </div>
+
+    <div class="grid" id="grid" aria-live="polite"></div>
+  </section>
+
+  <section class="wrap usage" id="usage">
+    <div class="sec-head">
+      <p class="kicker">Use it anywhere</p>
+      <h2>Copy the code. Drop it in. Done.</h2>
+      <p>Every icon is plain inline SVG with <code>currentColor</code> — it inherits the colour and size of your text. Click any icon above to load its snippet here.</p>
+    </div>
+    <div class="code-card">
+      <div class="code-top">
+        <div class="dots"><i></i><i></i><i></i></div>
+        <div class="tabs" id="codeTabs" role="tablist" aria-label="Code format">
+          <button type="button" data-fmt="html" class="is-on">HTML</button>
+          <button type="button" data-fmt="jsx">JSX / React</button>
+          <button type="button" data-fmt="sprite">SVG sprite</button>
+        </div>
+        <div class="cur">icon: <b id="curIcon">dashboard</b></div>
+        <button type="button" class="copy-code" id="copyCode">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          Copy
+        </button>
+      </div>
+      <pre><code id="codeBlock"></code></pre>
+    </div>
+    <p class="hint">Tip: press <kbd>/</kbd> to search, <kbd>Esc</kbd> to clear · click an icon to copy its SVG instantly</p>
+  </section>
+
+  <section class="wrap" id="why">
+    <div class="why">
+      <div class="w"><div class="wi"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6.3"/><circle cx="10" cy="10" r="3"/><circle cx="10" cy="10" r=".9"/></svg></div><b>One consistent grid</b><span>Every shape is drawn on a 20×20 grid with 1.5px round strokes, so icons never look mismatched in a toolbar or menu.</span></div>
+      <div class="w"><div class="wi"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11.2 3.5 5.6 11H9l-1 5.5L14.4 9H11z"/></svg></div><b>Zero dependencies</b><span>No icon font, no CDN, no build step. The whole set is a few kilobytes of inline SVG that works offline forever.</span></div>
+      <div class="w"><div class="wi"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.2 16 5v5.2c0 3.3-2.4 5.7-6 6.6-3.6-.9-6-3.3-6-6.6V5z"/><path d="M7.6 9.8 9.4 11.6l3.2-3.4"/></svg></div><b>MIT licensed</b><span>Free for personal and commercial projects. Keep the copyright notice and use them in websites, apps, dashboards and products.</span></div>
+      <div class="w"><div class="wi"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.6l1.9 4 4.3.5-3.1 2.9.8 4.3-3.9-2.2-3.9 2.2.8-4.3L4 8.1l4.3-.5z"/></svg></div><b>Open source</b><span>SVG files live in the repository. File requests, suggest icons or contribute improvements on <a href="https://github.com/sarfaraz-ahmad-sa/seeficons" target="_blank" rel="noopener" style="color:var(--blue-dark);font-weight:600;text-decoration:none">GitHub</a>.</span></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <div class="brandline">
+        <span class="mark" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="5.6" height="5.6" rx="1.6"/><rect x="10.9" y="3.5" width="5.6" height="5.6" rx="1.6"/><rect x="3.5" y="10.9" width="5.6" height="5.6" rx="1.6"/><rect x="10.9" y="10.9" width="5.6" height="5.6" rx="1.6"/></svg></span>
+        SEEF Icons — 66 free line icons
+      </div>
+      <div>
+        <a href="https://github.com/sarfaraz-ahmad-sa/seeficons" target="_blank" rel="noopener">Source on GitHub</a> · <a href="https://github.com/sarfaraz-ahmad-sa" target="_blank" rel="noopener">Sarfarazahmad</a> · <a href="https://sarfaraz-ahmad-sa.github.io/seefops-crm/" target="_blank" rel="noopener">SEEF Ops CRM</a>
+      </div>
+    </div>
+    <div class="small">
+      <strong>© 2026 Sarfarazahmad.</strong> Free and open source under the MIT licence. Designed originally for the SEEF Ops CRM interface, now shared with everyone. If SEEF Icons helped your project, a star or a share is appreciated.
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+  var ICONS = [{"name":"dashboard","body":"<rect x=\"3.5\" y=\"4\" width=\"13\" height=\"12\" rx=\"2.5\"/><path d=\"M6.8 12.6l2.8-3 2.4 2 3.6-4.1\"/>"},{"name":"funnel","body":"<path d=\"M3.5 4.5h13l-5 6v5.3l-3-1.6v-3.7z\"/>"},{"name":"clock","body":"<circle cx=\"10\" cy=\"10\" r=\"6.5\"/><path d=\"M10 6.6V10l2.6 1.6\"/>"},{"name":"database","body":"<ellipse cx=\"10\" cy=\"5.6\" rx=\"5.5\" ry=\"2.2\"/><path d=\"M4.5 5.6v8.8c0 1.2 2.5 2.2 5.5 2.2s5.5-1 5.5-2.2V5.6\"/><path d=\"M4.5 10.2c0 1.2 2.5 2.2 5.5 2.2s5.5-1 5.5-2.2\"/>"},{"name":"copy","body":"<rect x=\"7.5\" y=\"7.5\" width=\"9\" height=\"9\" rx=\"2\"/><path d=\"M12.5 7.5V5.5a2 2 0 0 0-2-2h-5a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h2\"/>"},{"name":"shuffle","body":"<path d=\"M3.5 6H7l6 8h3\"/><path d=\"M13.4 4.6 16.4 6l-3 1.4\"/><path d=\"M3.5 14H7l1.7-2.2\"/><path d=\"M13.4 12.6 16.4 14l-3 1.4\"/>"},{"name":"tag","body":"<path d=\"M3.5 4.5H9l7 7-4.5 4.5-7-7z\"/><circle cx=\"6.9\" cy=\"7.9\" r=\"1.1\"/>"},{"name":"users","body":"<circle cx=\"8\" cy=\"7.6\" r=\"2.6\"/><path d=\"M3.5 16.5c0-2.8 2-4.6 4.5-4.6s4.5 1.8 4.5 4.6\"/><path d=\"M13.4 5.7a2.6 2.6 0 0 1 0 3.8\"/><path d=\"M14.2 12.6c1.5.7 2.3 2.1 2.3 3.9\"/>"},{"name":"user","body":"<circle cx=\"10\" cy=\"7.6\" r=\"2.8\"/><path d=\"M4.5 16.5c0-3 2.4-5 5.5-5s5.5 2 5.5 5\"/>"},{"name":"user-plus","body":"<circle cx=\"8\" cy=\"7.6\" r=\"2.8\"/><path d=\"M3.5 16.5c0-3 2-5 4.5-5 .9 0 1.7.2 2.4.6\"/><path d=\"M15 10.5v5M12.5 13h5\"/>"},{"name":"building","body":"<rect x=\"4.5\" y=\"3.5\" width=\"8\" height=\"13\" rx=\"1.5\"/><path d=\"M12.5 8.5h3v8h-3\"/><path d=\"M7 7h3M7 10h3M7 13h3\"/>"},{"name":"shield","body":"<path d=\"M10 3.2 16 5v5.2c0 3.3-2.4 5.7-6 6.6-3.6-.9-6-3.3-6-6.6V5z\"/><path d=\"M7.6 9.8 9.4 11.6l3.2-3.4\"/>"},{"name":"lock","body":"<rect x=\"4.6\" y=\"8.6\" width=\"10.8\" height=\"7.4\" rx=\"2\"/><path d=\"M6.9 8.6V6.7a3.1 3.1 0 0 1 6.2 0v1.9\"/>"},{"name":"sliders","body":"<path d=\"M3.5 6.5h13M3.5 10h13M3.5 13.5h13\"/><circle cx=\"8\" cy=\"6.5\" r=\"1.7\"/><circle cx=\"13\" cy=\"10\" r=\"1.7\"/><circle cx=\"7\" cy=\"13.5\" r=\"1.7\"/>"},{"name":"route","body":"<circle cx=\"5.5\" cy=\"5.5\" r=\"2\"/><circle cx=\"14.5\" cy=\"14.5\" r=\"2\"/><path d=\"M7.5 5.5h5a2 2 0 0 1 2 2v5\"/>"},{"name":"grid","body":"<rect x=\"3.5\" y=\"3.5\" width=\"5.6\" height=\"5.6\" rx=\"1.6\"/><rect x=\"10.9\" y=\"3.5\" width=\"5.6\" height=\"5.6\" rx=\"1.6\"/><rect x=\"3.5\" y=\"10.9\" width=\"5.6\" height=\"5.6\" rx=\"1.6\"/><rect x=\"10.9\" y=\"10.9\" width=\"5.6\" height=\"5.6\" rx=\"1.6\"/>"},{"name":"target","body":"<circle cx=\"10\" cy=\"10\" r=\"6.3\"/><circle cx=\"10\" cy=\"10\" r=\"3\"/><circle cx=\"10\" cy=\"10\" r=\".9\"/>"},{"name":"trending-up","body":"<path d=\"M3.5 13.5 8 9l3 3 5.5-5.5\"/><path d=\"M12.5 6.5h4v4\"/>"},{"name":"trending-down","body":"<path d=\"M3.5 6.5 8 11l3-3 5.5 5.5\"/><path d=\"M12.5 13.5h4v-4\"/>"},{"name":"money","body":"<rect x=\"3\" y=\"5.6\" width=\"14\" height=\"8.8\" rx=\"2\"/><circle cx=\"10\" cy=\"10\" r=\"2.3\"/>"},{"name":"percent","body":"<path d=\"M5.6 5.6l8.8 8.8\"/><circle cx=\"6.4\" cy=\"6.4\" r=\"1.9\"/><circle cx=\"13.6\" cy=\"13.6\" r=\"1.9\"/>"},{"name":"timer","body":"<circle cx=\"10\" cy=\"11.5\" r=\"5.5\"/><path d=\"M10 9v2.8l2 1.2M7.5 3.5h5M10 3.5v2.1\"/>"},{"name":"receipt","body":"<path d=\"M5.5 3.5h9v13l-1.8-1.3-1.7 1.3-1.9-1.3-1.7 1.3-1.9-1.3z\"/><path d=\"M8 7.5h4M8 10.5h4\"/>"},{"name":"file","body":"<path d=\"M11.5 3.5H6.5A1.5 1.5 0 0 0 5 5v10a1.5 1.5 0 0 0 1.5 1.5h7A1.5 1.5 0 0 0 15 15V7z\"/><path d=\"M11.5 3.5V7H15\"/>"},{"name":"box","body":"<path d=\"M10 3.5 16.5 7v6L10 16.5 3.5 13V7z\"/><path d=\"M3.5 7 10 10.5 16.5 7M10 10.5v6\"/>"},{"name":"calendar","body":"<rect x=\"3.5\" y=\"5\" width=\"13\" height=\"11.5\" rx=\"2\"/><path d=\"M3.5 8.5h13M7 3.5V6M13 3.5V6\"/>"},{"name":"pin","body":"<path d=\"M10 17.4s5.5-5.2 5.5-9.2A5.5 5.5 0 0 0 4.5 8.2c0 4 5.5 9.2 5.5 9.2z\"/><circle cx=\"10\" cy=\"8.2\" r=\"2\"/>"},{"name":"phone","body":"<path d=\"M5.8 3.5h2.4l1.2 3.1-1.9 1.2a9 9 0 0 0 4.2 4.2l1.2-1.9 3.1 1.2v2.4c0 1-.8 1.8-1.8 1.8-5.2-.3-9.4-4.5-9.7-9.7 0-1 .8-1.8 1.8-1.8z\"/>"},{"name":"mail","body":"<rect x=\"3\" y=\"5\" width=\"14\" height=\"10\" rx=\"2\"/><path d=\"M3.9 6.4 10 11l6.1-4.6\"/>"},{"name":"message","body":"<path d=\"M4 5.5h12v8H9.2L5.4 16.5v-3H4z\"/>"},{"name":"bell","body":"<path d=\"M6.3 8.2a3.7 3.7 0 0 1 7.4 0c0 3.3 1.4 4.5 1.4 4.5H4.9s1.4-1.2 1.4-4.5z\"/><path d=\"M8.4 15.4a1.7 1.7 0 0 0 3.2 0\"/>"},{"name":"star","body":"<path d=\"M10 3.6l1.9 4 4.3.5-3.1 2.9.8 4.3-3.9-2.2-3.9 2.2.8-4.3L4 8.1l4.3-.5z\"/>"},{"name":"flag","body":"<path d=\"M5.5 3.5V17\"/><path d=\"M5.5 4.5h8.4l-1.6 3.2L14 11H5.5\"/>"},{"name":"lightning","body":"<path d=\"M11.2 3.5 5.6 11H9l-1 5.5L14.4 9H11z\"/>"},{"name":"sparkle","body":"<path d=\"M9.6 3.6l1.5 3.7 3.7 1.5-3.7 1.5-1.5 3.7-1.5-3.7L4.4 8.8l3.7-1.5z\"/><path d=\"M15.3 13.4l.7 1.6 1.6.7-1.6.7-.7 1.6-.7-1.6-1.6-.7 1.6-.7z\"/>"},{"name":"check","body":"<path d=\"M3.8 10.6 7.8 14.8l8.4-10\"/>"},{"name":"check-circle","body":"<circle cx=\"10\" cy=\"10\" r=\"6.5\"/><path d=\"M7.2 10.3 9.2 12.3l3.7-4\"/>"},{"name":"x","body":"<path d=\"M4.8 4.8l10.4 10.4M15.2 4.8 4.8 15.2\"/>"},{"name":"x-circle","body":"<circle cx=\"10\" cy=\"10\" r=\"6.5\"/><path d=\"M7.9 7.9l4.2 4.2M12.1 7.9l-4.2 4.2\"/>"},{"name":"alert","body":"<path d=\"M10 3.6 16.8 15.8H3.2z\"/><path d=\"M10 8.4v3.2\"/><circle cx=\"10\" cy=\"13.8\" r=\".7\"/>"},{"name":"info","body":"<circle cx=\"10\" cy=\"10\" r=\"6.5\"/><path d=\"M10 9.3v3.9\"/><circle cx=\"10\" cy=\"6.9\" r=\".7\"/>"},{"name":"dot","body":"<circle cx=\"10\" cy=\"10\" r=\"3.6\"/>"},{"name":"home","body":"<path d=\"M3.5 9.8 10 4.2l6.5 5.6V16a1.5 1.5 0 0 1-1.5 1.5h-3v-4.4H8v4.4H5A1.5 1.5 0 0 1 3.5 16z\"/>"},{"name":"folder","body":"<path d=\"M3.5 6.2A1.7 1.7 0 0 1 5.2 4.5h2.6l1.5 1.8h5.4a1.7 1.7 0 0 1 1.7 1.7v6.3a1.7 1.7 0 0 1-1.7 1.7H5.2a1.7 1.7 0 0 1-1.7-1.7z\"/>"},{"name":"ledger","body":"<rect x=\"4.5\" y=\"3.5\" width=\"11\" height=\"13\" rx=\"1.7\"/><path d=\"M7.5 3.5v13M10.5 7.5h3M10.5 10.5h3\"/>"},{"name":"ticket","body":"<path d=\"M4 6.5h12v2.2a1.3 1.3 0 0 0 0 2.6v2.2H4v-2.2a1.3 1.3 0 0 0 0-2.6z\"/><path d=\"M9 6.5v7\"/>"},{"name":"plus","body":"<path d=\"M10 4.5v11M4.5 10h11\"/>"},{"name":"minus","body":"<path d=\"M4.5 10h11\"/>"},{"name":"pencil","body":"<path d=\"M13.2 3.6 16.4 6.8 7.6 15.6H4.4v-3.2z\"/><path d=\"M11.6 5.2l3.2 3.2\"/>"},{"name":"trash","body":"<path d=\"M4.5 6.5h11M8.5 6.5v-2h3v2\"/><path d=\"M6.6 6.5l.7 9.2a1 1 0 0 0 1 .9h3.4a1 1 0 0 0 1-.9l.7-9.2\"/><path d=\"M8.7 9.5v4.4M11.3 9.5v4.4\"/>"},{"name":"refresh","body":"<path d=\"M16 10a6 6 0 1 1-1.9-4.4\"/><path d=\"M16.2 3.8v3.7h-3.7\"/>"},{"name":"filter","body":"<path d=\"M3.5 4.5h13l-5 6v5.3l-3-1.6v-3.7z\"/>"},{"name":"search","body":"<circle cx=\"9\" cy=\"9\" r=\"4.8\"/><path d=\"M12.6 12.6 16.4 16.4\"/>"},{"name":"export","body":"<path d=\"M10 3.5v9\"/><path d=\"M6.6 9.4 10 12.8l3.4-3.4\"/><path d=\"M4 16.5h12\"/>"},{"name":"import","body":"<path d=\"M10 12.8v-9\"/><path d=\"M6.6 7.2 10 3.8l3.4 3.4\"/><path d=\"M4 16.5h12\"/>"},{"name":"print","body":"<path d=\"M6.6 8V3.5h6.8V8\"/><rect x=\"3.5\" y=\"8\" width=\"13\" height=\"6\" rx=\"1.5\"/><path d=\"M6.6 11.6h6.8v4.9H6.6z\"/>"},{"name":"external","body":"<path d=\"M8.5 5.5H5.6a1.6 1.6 0 0 0-1.6 1.6v7.3a1.6 1.6 0 0 0 1.6 1.6h7.3a1.6 1.6 0 0 0 1.6-1.6v-2.9\"/><path d=\"M11.6 3.5h4.9v4.9\"/><path d=\"M16.2 3.8 10.6 9.4\"/>"},{"name":"more","body":"<circle cx=\"5.5\" cy=\"10\" r=\"1\"/><circle cx=\"10\" cy=\"10\" r=\"1\"/><circle cx=\"14.5\" cy=\"10\" r=\"1\"/>"},{"name":"arrow-right","body":"<path d=\"M4 10h11\"/><path d=\"M11.2 6.2 15 10l-3.8 3.8\"/>"},{"name":"arrow-up-right","body":"<path d=\"M5 15 15 5\"/><path d=\"M7.6 5h7.4v7.4\"/>"},{"name":"chevron-right","body":"<path d=\"M8.2 5.6 12.6 10l-4.4 4.4\"/>"},{"name":"chevron-down","body":"<path d=\"M5.6 8.2 10 12.6l4.4-4.4\"/>"},{"name":"chart","body":"<path d=\"M4 16V10M10 16V4.5M16 16v-8\"/>"},{"name":"pie","body":"<circle cx=\"10\" cy=\"10\" r=\"6.5\"/><path d=\"M10 3.5V10h6.5\"/>"},{"name":"list","body":"<path d=\"M4 6h12M4 10h12M4 14h7\"/>"},{"name":"table","body":"<rect x=\"3.5\" y=\"4.5\" width=\"13\" height=\"11\" rx=\"1.5\"/><path d=\"M3.5 8.5h13M8.4 8.5v7\"/>"}];
+  var GROUPS = {
+    essentials: ['dashboard','clock','grid','list','table','search','filter','sliders','refresh','check','x','plus','minus','dot','info','alert','sparkle','lightning','more','chevron-right','chevron-down','arrow-right','arrow-up-right','external','home','folder'],
+    business: ['funnel','route','tag','users','user','user-plus','building','shield','lock','target','trending-up','trending-down','money','percent','receipt','ledger','ticket','calendar','pin','phone','mail','message','bell','star','flag','timer'],
+    actions: ['database','copy','shuffle','file','box','check-circle','x-circle','pencil','trash','export','import','print','chart','pie']
+  };
+  var byName = {};
+  ICONS.forEach(function (i) { byName[i.name] = i; });
+  var GROUP_LABELS = { all: 'All', essentials: 'Essentials', business: 'Business', actions: 'Actions' };
+  var GROUP_COLORS = { current: 'currentColor', ink: '#18181B', blue: '#2B7FFF', green: '#16A34A', amber: '#D97706', red: '#DC2626', violet: '#7C3AED' };
+  var SWATCHES = [
+    { id: 'current', label: 'Auto', style: 'conic-gradient(from 0deg,#18181B 0 50%,#fff 50% 100%)' },
+    { id: 'ink', label: 'Ink', style: '#18181B' },
+    { id: 'blue', label: 'Blue', style: '#2B7FFF' },
+    { id: 'green', label: 'Green', style: '#16A34A' },
+    { id: 'amber', label: 'Amber', style: '#D97706' },
+    { id: 'red', label: 'Red', style: '#DC2626' },
+    { id: 'violet', label: 'Violet', style: '#7C3AED' }
+  ];
+
+  var state = { q: '', group: 'all', size: 24, stroke: 1.5, colorId: 'current', bg: 'light', active: 'dashboard', fmt: 'html' };
+  var $ = function (id) { return document.getElementById(id); };
+  function svgInner(icon) { return icon.body; }
+  function strokeColor() { return state.colorId === 'current' ? 'currentColor' : GROUP_COLORS[state.colorId]; }
+  function svgPreview(icon) {
+    return '<svg xmlns="http://www.w3.org/2000/svg" width="' + state.size + '" height="' + state.size + '" viewBox="0 0 20 20" fill="none" stroke="' + strokeColor() + '" stroke-width="' + state.stroke + '" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + svgInner(icon) + '</svg>';
+  }
+  function svgStandalone(icon, useSize, useStroke, color) {
+    return '<svg xmlns="http://www.w3.org/2000/svg" width="' + useSize + '" height="' + useSize + '" viewBox="0 0 20 20" fill="none" stroke="' + color + '" stroke-width="' + useStroke + '" stroke-linecap="round" stroke-linejoin="round">' + svgInner(icon) + '</svg>';
+  }
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
+  function toast(msg) {
+    var t = $('toast'); t.textContent = msg; t.classList.add('show');
+    clearTimeout(toast._t); toast._t = setTimeout(function () { t.classList.remove('show'); }, 2200);
+  }
+  function copyText(text, okMsg) {
+    var done = function () { toast(okMsg); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(fallback);
+    } else { fallback(); }
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('Could not copy — please copy manually'); }
+      document.body.removeChild(ta);
+    }
+  }
+
+  /* hero icons */
+  var heroNames = ['dashboard','funnel','users','tag','money','receipt','chart','target','route','clock','shield','sparkle'];
+  $('heroIcons').innerHTML = heroNames.filter(function (n) { return byName[n]; }).map(function (n) {
+    return '<span class="hi">' + svgStandalone(byName[n], 23, 1.5, 'currentColor') + '</span>';
+  }).join('');
+
+  /* chips */
+  function groupCount(g) { return g === 'all' ? ICONS.length : GROUPS[g].length; }
+  $('chips').innerHTML = Object.keys(GROUP_LABELS).map(function (g) {
+    return '<button type="button" class="chip' + (g === 'all' ? ' is-on' : '') + '" data-group="' + g + '">' + GROUP_LABELS[g] + ' <span class="cnt">' + groupCount(g) + '</span></button>';
+  }).join('');
+  $('chips').addEventListener('click', function (e) {
+    var b = e.target.closest('.chip'); if (!b) { return; }
+    state.group = b.getAttribute('data-group');
+    Array.prototype.forEach.call($('chips').children, function (c) { c.classList.toggle('is-on', c === b); });
+    renderGrid();
+  });
+
+  /* swatches */
+  $('swatches').innerHTML = SWATCHES.map(function (s) {
+    return '<button type="button" class="sw' + (s.id === state.colorId ? ' is-on' : '') + '" data-color="' + s.id + '" title="' + s.label + '" aria-label="' + s.label + ' colour" style="background:' + s.style + '"></button>';
+  }).join('');
+  $('swatches').addEventListener('click', function (e) {
+    var b = e.target.closest('.sw'); if (!b) { return; }
+    state.colorId = b.getAttribute('data-color');
+    Array.prototype.forEach.call($('swatches').children, function (c) { c.classList.toggle('is-on', c === b); });
+    renderGrid(); renderCode();
+  });
+
+  /* bg seg */
+  $('bgSeg').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) { return; }
+    state.bg = b.getAttribute('data-bg');
+    Array.prototype.forEach.call($('bgSeg').children, function (c) { c.classList.toggle('is-on', c === b); });
+    renderGrid();
+  });
+
+  /* sliders */
+  $('sizeRange').addEventListener('input', function () { state.size = parseInt(this.value, 10); $('sizeOut').textContent = state.size + 'px'; renderGrid(); renderCode(); });
+  $('strokeRange').addEventListener('input', function () { state.stroke = parseFloat(this.value); $('strokeOut').textContent = state.stroke.toFixed(1); renderGrid(); renderCode(); });
+  $('search').addEventListener('input', function () { state.q = this.value.trim().toLowerCase(); renderGrid(); });
+
+  /* code tabs */
+  $('codeTabs').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) { return; }
+    state.fmt = b.getAttribute('data-fmt');
+    Array.prototype.forEach.call($('codeTabs').children, function (c) { c.classList.toggle('is-on', c === b); });
+    renderCode();
+  });
+
+  function jsxFromSvg(svg) {
+    return svg.replace(/stroke-width=/g, 'strokeWidth=').replace(/stroke-linecap=/g, 'strokeLinecap=').replace(/stroke-linejoin=/g, 'strokeLinejoin=').replace(/aria-hidden=/g, 'aria-hidden=');
+  }
+  function highlight(code) {
+    var s = esc(code);
+    s = s.replace(/(&lt;\/?)([a-zA-Z0-9]+)/g, '$1<span class="tag">$2</span>');
+    s = s.replace(/([a-zA-Z-]+)=(&quot;[^&]*?&quot;)/g, '<span class="attr">$1</span>=<span class="str">$2</span>');
+    return s;
+  }
+  function renderCode() {
+    var icon = byName[state.active] || ICONS[0];
+    var color = state.colorId === 'current' ? 'currentColor' : GROUP_COLORS[state.colorId];
+    var code, comment = '';
+    if (state.fmt === 'html') {
+      comment = '<!-- SEEF Icons · ' + icon.name + ' · MIT License · © 2026 Sarfarazahmad -->\n';
+      code = comment + svgStandalone(icon, state.size, state.stroke, color);
+    } else if (state.fmt === 'jsx') {
+      comment = '// SEEF Icons · ' + icon.name + ' · MIT License · © 2026 Sarfarazahmad\n';
+      code = comment + jsxFromSvg(svgStandalone(icon, state.size, state.stroke, color));
+    } else {
+      comment = '<!-- SEEF Icons sprite · MIT License · © 2026 Sarfarazahmad -->\n';
+      code = comment + '<svg xmlns="http://www.w3.org/2000/svg" style="display:none">\n  <symbol id="i-' + icon.name + '" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="' + state.stroke + '" stroke-linecap="round" stroke-linejoin="round">' + svgInner(icon) + '</symbol>\n</svg>\n\n<svg width="' + state.size + '" height="' + state.size + '" aria-hidden="true"><use href="#i-' + icon.name + '"/></svg>';
+    }
+    $('curIcon').textContent = icon.name;
+    $('codeBlock').innerHTML = highlight(code);
+    $('codeBlock').dataset.raw = code;
+  }
+  $('copyCode').addEventListener('click', function () {
+    var raw = $('codeBlock').dataset.raw || '';
+    copyText(raw, 'Copied ' + state.fmt.toUpperCase() + ' for "' + state.active + '"');
+  });
+
+  function matchesGroup(name) {
+    return state.group === 'all' || (GROUPS[state.group] && GROUPS[state.group].indexOf(name) !== -1);
+  }
+  function renderGrid() {
+    var list = ICONS.filter(function (i) {
+      return matchesGroup(i.name) && (!state.q || i.name.toLowerCase().indexOf(state.q) !== -1);
+    });
+    $('count').textContent = list.length + (list.length === 1 ? ' icon' : ' icons') + (state.q ? ' matching "' + state.q + '"' : '');
+    if (!list.length) {
+      $('grid').innerHTML = '<div class="empty"><strong>No icons found</strong>Try another word like “user”, “arrow”, “money” or clear the search.</div>';
+      return;
+    }
+    $('grid').innerHTML = list.map(function (icon) {
+      var previewSvg = '<svg xmlns="http://www.w3.org/2000/svg" width="' + state.size + '" height="' + state.size + '" viewBox="0 0 20 20" fill="none" stroke="' + strokeColor() + '" stroke-width="' + state.stroke + '" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + svgInner(icon) + '</svg>';
+      return '<div class="card' + (state.bg === 'dark' ? ' is-dark' : '') + '" data-name="' + icon.name + '">' +
+        '<button type="button" class="preview" data-action="copy" title="Copy ' + icon.name + ' SVG" aria-label="Copy ' + icon.name + ' SVG">' + previewSvg + '</button>' +
+        '<div class="meta"><span class="name">' + icon.name + '</span>' +
+        '<button type="button" class="icon-btn" data-action="copy" title="Copy SVG" aria-label="Copy ' + icon.name + ' SVG"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="7.5" y="7.5" width="9" height="9" rx="2"/><path d="M12.5 7.5V5.5a2 2 0 0 0-2-2h-5a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h2"/></svg></button>' +
+        '<button type="button" class="icon-btn" data-action="download" title="Download SVG" aria-label="Download ' + icon.name + ' SVG"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5v9"/><path d="M6.6 9.4 10 12.8l3.4-3.4"/><path d="M4 16.5h12"/></svg></button>' +
+        '</div></div>';
+    }).join('');
+  }
+  $('grid').addEventListener('click', function (e) {
+    var btn = e.target.closest('[data-action]'); if (!btn) { return; }
+    var card = btn.closest('.card'); if (!card) { return; }
+    var name = card.getAttribute('data-name');
+    var icon = byName[name]; if (!icon) { return; }
+    state.active = name;
+    renderCode();
+    if (btn.getAttribute('data-action') === 'download') {
+      var color = state.colorId === 'current' ? 'currentColor' : GROUP_COLORS[state.colorId];
+      var svg = svgStandalone(icon, state.size, state.stroke, color);
+      var blob = new Blob([svg + '\n'], { type: 'image/svg+xml' });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url; a.download = 'seef-' + name + '.svg';
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      setTimeout(function () { URL.revokeObjectURL(url); }, 500);
+      toast('Downloaded seef-' + name + '.svg');
+    } else {
+      var color2 = state.colorId === 'current' ? 'currentColor' : GROUP_COLORS[state.colorId];
+      var markup = svgStandalone(icon, state.size, state.stroke, color2);
+      copyText(markup, 'Copied "' + name + '" SVG (' + state.size + 'px, stroke ' + state.stroke + ')');
+    }
+  });
+
+  // keyboard shortcut: "/" focuses search, Escape clears
+  document.addEventListener('keydown', function (e) {
+    var tag = (e.target && e.target.tagName || '').toLowerCase();
+    if (e.key === '/' && tag !== 'input' && tag !== 'textarea') { e.preventDefault(); $('search').focus(); $('search').select(); }
+    if (e.key === 'Escape' && document.activeElement === $('search')) { $('search').value = ''; state.q = ''; renderGrid(); $('search').blur(); }
+  });
+
+  renderGrid();
+  renderCode();
+})();
+</script>
+</body>
+</html>
