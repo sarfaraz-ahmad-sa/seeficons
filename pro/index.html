@@ -181,6 +181,52 @@ footer a{color:var(--ink-2);text-decoration:none;font-weight:550}
 footer a:hover{text-decoration:underline}
 footer .small{font-size:12px;color:var(--muted);margin-top:12px;line-height:1.6}
 footer .small strong{color:var(--ink-2)}
+/* Manual WhatsApp order dialog */
+.od{position:fixed;inset:0;margin:auto;z-index:70;width:min(540px,calc(100vw - 24px));max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);padding:0;border:0;border-radius:22px;background:var(--surface);color:var(--ink);box-shadow:0 30px 90px -20px rgba(0,0,0,.55);overflow:auto}
+.od::backdrop{background:rgba(9,9,12,.66);backdrop-filter:blur(5px)}
+.od[open]{animation:odpop .2s ease-out}
+@keyframes odpop{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+.od-head{position:relative;display:flex;justify-content:space-between;gap:14px;align-items:flex-start;padding:22px 22px 20px;background:radial-gradient(440px 190px at 96% 0%,rgba(43,127,255,.42),transparent 68%),linear-gradient(135deg,#0A0A0D,#15151D);color:#FAFAFA}
+.od-kicker{display:block;font-size:11px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;color:#7DB6FF}
+.od-head h2{margin:4px 0 0;font-size:24px;line-height:1.15;letter-spacing:-.025em;font-weight:750}
+.od-head p{margin:7px 0 0;font-size:12.5px;color:#B8B8C4;line-height:1.5;max-width:365px}
+.od-x{flex:0 0 auto;width:34px;height:34px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.08);color:#fff;display:grid;place-items:center;cursor:pointer;transition:background .15s}
+.od-x:hover{background:rgba(255,255,255,.18)}
+.od-x svg{width:16px;height:16px}
+.od-body{padding:20px 22px 22px}
+.od-steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 18px;padding:0}
+.od-steps li{background:var(--inset);border:1px solid var(--line);border-radius:12px;padding:9px 10px;font-size:11.5px;line-height:1.4;color:var(--muted);font-weight:500}
+.od-steps b{display:flex;align-items:center;gap:6px;color:var(--ink);font-size:12px;font-weight:700;margin-bottom:2px}
+.od-steps i{font-style:normal;display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;background:var(--ink);color:#fff;font-size:10px;font-weight:750;flex:0 0 auto}
+.od-steps li:first-child{border-color:#BBF7D0;background:var(--green-soft);color:#166534}
+.od-steps li:first-child i{background:var(--green)}
+@media(max-width:440px){.od-steps{grid-template-columns:1fr;gap:6px}.od-steps li{display:flex;align-items:center;gap:8px;padding:6px 10px}.od-steps b{margin:0}.od-body{padding:16px 16px 18px}.od-head{padding:18px 16px}.od-head h2{font-size:22px}}
+.od-field{display:block;margin-bottom:13px}
+.od-field > span{display:block;font-size:12.5px;font-weight:650;color:var(--ink-2);margin-bottom:5px}
+.od-field input,.od-field select,.od-field textarea{display:block;width:100%;border:1px solid var(--line-2);background:var(--surface);color:var(--ink);border-radius:11px;padding:10px 12px;font:inherit;font-size:14px;line-height:1.4;transition:border-color .15s,box-shadow .15s}
+.od-field input::placeholder,.od-field textarea::placeholder{color:var(--faint)}
+.od-field input:focus,.od-field select:focus,.od-field textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(43,127,255,.16)}
+.od-field textarea{resize:vertical;min-height:64px}
+.od-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:480px){.od-row{grid-template-columns:1fr;gap:0}}
+.od .btn{width:100%}
+.btn.wa{background:#1FA855;color:#fff;box-shadow:0 14px 30px -12px rgba(31,168,85,.7)}
+.btn.wa:hover{background:#178A45}
+.btn.wa svg{width:17px;height:17px}
+.od-alt{margin-top:8px}
+.od-privacy{font-size:11.5px;color:var(--muted);line-height:1.55;margin:12px 0 0;text-align:center}
+.od-privacy strong{color:var(--ink-2);font-weight:600}
+.od-hp{position:absolute !important;left:-9999px !important;width:1px !important;height:1px !important;opacity:0 !important;pointer-events:none}
+.od-done{text-align:center;padding:6px 0 2px}
+.od-check{width:58px;height:58px;border-radius:50%;background:var(--green-soft);color:var(--green);display:grid;place-items:center;margin:0 auto 12px;border:1px solid #BBF7D0}
+.od-check svg{width:28px;height:28px}
+.od-done h3{margin:0 0 7px;font-size:20px;letter-spacing:-.02em}
+.od-done p{margin:0 auto 13px;color:var(--muted);font-size:13.5px;line-height:1.6;max-width:410px}
+.od-recap{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:5px 8px;background:var(--inset);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:12px;font-weight:650;color:var(--ink-2);margin:0 0 17px}
+.od-done .btn{margin-bottom:8px}
+.od-link{display:block;margin:5px auto 0;padding:6px 10px;border:0;background:none;color:var(--muted);font-size:12.5px;font-weight:600;cursor:pointer}
+.od-link:hover{color:var(--ink)}
+body.od-open{overflow:hidden}
 .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:10px 16px;border-radius:11px;font-size:13px;font-weight:550;box-shadow:var(--sh-lg);opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:60;white-space:nowrap;max-width:90vw;text-align:center}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
@@ -252,7 +298,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
     <div class="sec-head">
       <p class="kicker">Simple pricing</p>
       <h2>Pay once. Use it forever.</h2>
-      <p>Launch pricing for the first release. Prices in USD; PKR accepted via local bank / Easypaisa transfer.</p>
+      <p>Launch pricing for the first release. Pay in USD or PKR — Easypaisa, JazzCash, bank transfer and other methods accepted.</p>
     </div>
     <div class="pricing-grid">
       <div class="plan">
@@ -296,7 +342,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
         <button class="btn outline" type="button" data-plan="extended">Get Extended — $99</button>
       </div>
     </div>
-    <p class="paynote">Secure checkout via <strong>Gumroad / Lemon Squeezy</strong> coming online soon. Want to order right now? <a href="https://github.com/sarfaraz-ahmad-sa" target="_blank" rel="noopener" style="color:var(--blue-dark);font-weight:600;text-decoration:none">Message Sarfarazahmad on GitHub →</a></p>
+    <p class="paynote"><strong>Manual checkout via WhatsApp.</strong> Pick a plan → send your order → receive payment details (Easypaisa, JazzCash, bank transfer or other). After payment is confirmed, the full ZIP is delivered manually on WhatsApp or email. No card details are collected on this site.</p>
   </section>
 
   <section class="wrap" id="compare">
@@ -346,7 +392,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
       <details><summary>Can I get a refund?</summary><div class="a">Because this is a digital download with a free preview of 36 icons, all sales are final. Please try the preview first to make sure the style fits your product — if you are unsure, message before buying.</div></details>
       <details><summary>Will I get future icons and updates?</summary><div class="a">Yes — v1.x updates (fixes and small additions to the same set) are free for buyers. Major future versions may be offered to existing customers at a discount.</div></details>
       <details><summary>Do I have to credit SEEF Icons in my app?</summary><div class="a">No. Attribution is appreciated but not required for Pro. (The free set requires keeping the MIT copyright notice when redistributed.)</div></details>
-      <details><summary>How do I pay from Pakistan?</summary><div class="a">International card checkout is coming via Gumroad / Lemon Squeezy. Local buyers can message <a href="https://github.com/sarfaraz-ahmad-sa" target="_blank" rel="noopener">Sarfarazahmad on GitHub</a> to arrange bank transfer or Easypaisa / JazzCash.</div></details>
+      <details><summary>How does ordering and delivery work?</summary><div class="a"><strong>Manual checkout on WhatsApp.</strong> Click any plan, fill in your name, email and preferred payment method, then press <em>Send order on WhatsApp</em>. Sarfarazahmad replies with payment details. Once your payment is confirmed, the full ZIP (with your commercial licence) is delivered manually on WhatsApp or by email. The 36 preview icons on this page stay free to try; the complete 112-icon pack is only sent after payment.</div></details>
+      <details><summary>Which payment methods can I use?</summary><div class="a">Easypaisa, JazzCash and bank transfer are accepted. For international or other methods, message on WhatsApp and Sarfarazahmad will confirm what works. Prices are listed in USD; PKR launch prices are shown for local buyers.</div></details>
     </div>
   </section>
 
@@ -379,14 +426,82 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
   </div>
 </footer>
 
+<dialog id="orderDialog" class="od" aria-labelledby="orderTitle">
+  <div class="od-head">
+    <div>
+      <span class="od-kicker">Manual checkout · WhatsApp</span>
+      <h2 id="orderTitle">Order SEEF Icons Pro</h2>
+      <p>No card details on this site. Send your order, pay via Easypaisa / JazzCash / bank, then receive the full ZIP.</p>
+    </div>
+    <button type="button" class="od-x" id="orderClose" aria-label="Close order form"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="od-body">
+    <ol class="od-steps" aria-label="How ordering works">
+      <li><b><i>1</i>Send order</b>via WhatsApp</li>
+      <li><b><i>2</i>Pay</b>Easypaisa, JazzCash, bank or other</li>
+      <li><b><i>3</i>Get your ZIP</b>after payment is confirmed</li>
+    </ol>
+    <form id="orderForm">
+      <label class="od-field" for="orderPlan"><span>Plan</span>
+        <select id="orderPlan" name="plan">
+          <option value="solo">Solo — $19 · PKR 2,999 launch</option>
+          <option value="team">Team — $49 · PKR 7,499 launch</option>
+          <option value="extended">Extended — $99 · PKR 14,999 launch</option>
+        </select>
+      </label>
+      <div class="od-row">
+        <label class="od-field" for="orderName"><span>Your name</span>
+          <input id="orderName" name="name" type="text" autocomplete="name" placeholder="Full name" required maxlength="80">
+        </label>
+        <label class="od-field" for="orderBuyerEmail"><span>Your email</span>
+          <input id="orderBuyerEmail" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required maxlength="120">
+        </label>
+      </div>
+      <label class="od-field" for="orderPayment"><span>Preferred payment method</span>
+        <select id="orderPayment" name="payment">
+          <option value="Easypaisa">Easypaisa</option>
+          <option value="JazzCash">JazzCash</option>
+          <option value="Bank transfer">Bank transfer</option>
+          <option value="Other / not sure yet">Other / not sure yet — please guide me</option>
+        </select>
+      </label>
+      <label class="od-field" for="orderNote"><span>Anything else? <small style="font-weight:500;color:var(--muted)">(optional)</small></span>
+        <textarea id="orderNote" name="note" rows="2" maxlength="300" placeholder="e.g. business name, invoice needed, another payment method"></textarea>
+      </label>
+      <input type="text" name="company_website" id="orderWebsite" class="od-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn wa" type="submit" id="orderSubmit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20.5l1.6-5.5A8.4 8.4 0 1 1 21 11.5z"/><path d="M8.6 9.2c.4 2.5 2.7 4.8 5.2 5.2l1.1-1.3 1.7.8"/></svg> Send order on WhatsApp</button>
+      <button class="btn outline od-alt" type="button" id="orderEmailBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg> Email order instead</button>
+      <p class="od-privacy"><strong>Private &amp; simple.</strong> Your details are used only to process and deliver your order. By ordering you agree to the commercial licence and final-sale policy.</p>
+    </form>
+    <div class="od-done" id="orderDone" role="status" aria-live="polite" hidden>
+      <div class="od-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+      <h3 id="doneTitle">Almost done — send the message on WhatsApp</h3>
+      <p id="doneText">WhatsApp opened with your order details. Press Send; payment details will arrive in the same chat. After payment is confirmed, the full ZIP is delivered to you manually on WhatsApp or email.</p>
+      <div class="od-recap" id="orderRecap"></div>
+      <a class="btn wa" id="doneWa" href="#" target="_blank" rel="noopener">Open WhatsApp</a>
+      <a class="btn outline" id="doneEmail" href="#">Email order instead</a>
+      <button type="button" class="od-link" id="doneClose">Close</button>
+    </div>
+  </div>
+</dialog>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 (function () {
   'use strict';
-  // Add your checkout links here (Gumroad / Lemon Squeezy / Payhip etc.). Empty = order via GitHub.
+  // Optional future hosted checkout links (Gumroad / Lemon Squeezy / Payhip etc.). Empty = manual WhatsApp order form.
   var CHECKOUT = { solo: '', team: '', extended: '' };
-  var ORDER_URL = 'https://github.com/sarfaraz-ahmad-sa';
+  // Optional automatic email copy: create a free access key at https://web3forms.com (key is emailed to NOTIFY_EMAIL) and paste it here.
+  // Web3Forms access keys are designed to be public in front-end code. Leave empty to use the "Email order instead" draft button only.
+  var EMAIL_ACCESS_KEY = '';
+  var WHATSAPP_NUMBER = '923162659900';
+  var NOTIFY_EMAIL = 'sarfaraza19990@gmail.com';
+  var PLANS = {
+    solo: { name: 'Solo', usd: 19, pkr: '2,999' },
+    team: { name: 'Team', usd: 49, pkr: '7,499' },
+    extended: { name: 'Extended', usd: 99, pkr: '14,999' }
+  };
 
   var PREVIEW = [{"name": "compass", "body": "<circle cx=\"10\" cy=\"10\" r=\"6.6\"/><path d=\"M13 7l-1.8 4.2L7 13l1.8-4.2z\"/>"}, {"name": "move", "body": "<path d=\"M10 3.2v13.6M3.2 10h13.6\"/><path d=\"M8 5.2 10 3.2l2 2M8 14.8 10 16.8l2-2M5.2 8 3.2 10l2 2M14.8 8l2 2-2 2\"/>"}, {"name": "rotate-right", "body": "<path d=\"M15.6 10a5.6 5.6 0 1 0-1.8 4.1\"/><path d=\"M16 4.5v4h-4\"/>"}, {"name": "chevrons-right", "body": "<path d=\"M4.5 6.5 8 10l-3.5 3.5\"/><path d=\"M10.5 6.5 14 10l-3.5 3.5\"/>"}, {"name": "bar-chart-2", "body": "<path d=\"M3.5 16.5h13\"/><rect x=\"5\" y=\"10.5\" width=\"2.4\" height=\"6\" rx=\".7\"/><rect x=\"8.8\" y=\"7\" width=\"2.4\" height=\"9.5\" rx=\".7\"/><rect x=\"12.6\" y=\"4\" width=\"2.4\" height=\"12.5\" rx=\".7\"/>"}, {"name": "gauge", "body": "<path d=\"M3.8 13.5a6.7 6.7 0 1 1 12.4 0\"/><path d=\"M10 13.5l3.2-4\"/><circle cx=\"10\" cy=\"13.5\" r=\"1\"/><path d=\"M5 15.8h10\"/>"}, {"name": "layers", "body": "<path d=\"M10 3.6 3.5 7l6.5 3.4L16.5 7z\"/><path d=\"M3.5 10.5 10 13.9l6.5-3.4\"/><path d=\"M3.5 13.8 10 17.2l6.5-3.4\"/>"}, {"name": "candlestick", "body": "<path d=\"M6 3.5v2M6 14.5v2M14 3.5v1.5M14 12v3.5\"/><rect x=\"4.5\" y=\"5.5\" width=\"3\" height=\"9\" rx=\"1\"/><rect x=\"12.5\" y=\"5\" width=\"3\" height=\"7\" rx=\"1\"/>"}, {"name": "shopping-cart", "body": "<circle cx=\"6.2\" cy=\"16.2\" r=\"1.3\"/><circle cx=\"14.6\" cy=\"16.2\" r=\"1.3\"/><path d=\"M2.5 4h2.1l1.8 8.3h9.1l1.5-5.8H5.3\"/>"}, {"name": "truck", "body": "<path d=\"M2.5 6h9.5v8H2.5z\"/><path d=\"M12 9h3.3l2.2 2.6V14H12z\"/><circle cx=\"6\" cy=\"15.7\" r=\"1.5\"/><circle cx=\"14.6\" cy=\"15.7\" r=\"1.5\"/>"}, {"name": "qr-code", "body": "<rect x=\"3.5\" y=\"3.5\" width=\"5\" height=\"5\" rx=\"1\"/><rect x=\"11.5\" y=\"3.5\" width=\"5\" height=\"5\" rx=\"1\"/><rect x=\"3.5\" y=\"11.5\" width=\"5\" height=\"5\" rx=\"1\"/><path d=\"M11.5 11.5h2.2v2.2h-2.2zM14.8 14.8h1.7v1.7h-1.7zM11.5 15.3h.1M15.3 11.5h1.2\"/>"}, {"name": "wallet", "body": "<path d=\"M3.5 6.5a1.5 1.5 0 0 1 1.5-1.5h9.5v2.2\"/><rect x=\"3.5\" y=\"6.5\" width=\"13\" height=\"9.5\" rx=\"2\"/><path d=\"M16.5 9.2h-3a1.6 1.6 0 0 0 0 3.2h3\"/><circle cx=\"13.6\" cy=\"10.8\" r=\".5\"/>"}, {"name": "coins", "body": "<ellipse cx=\"8\" cy=\"6.5\" rx=\"4.5\" ry=\"1.8\"/><path d=\"M3.5 6.5v3.2c0 1 2 1.8 4.5 1.8s4.5-.8 4.5-1.8V6.5\"/><ellipse cx=\"12\" cy=\"13\" rx=\"4.5\" ry=\"1.8\"/><path d=\"M7.5 13v2.6c0 1 2 1.8 4.5 1.8s4.5-.8 4.5-1.8V13\"/><path d=\"M3.5 9.7v2.4c0 1 1.5 1.7 3.5 1.8\"/>"}, {"name": "vault", "body": "<rect x=\"3\" y=\"4.5\" width=\"14\" height=\"12\" rx=\"2\"/><circle cx=\"10\" cy=\"10.5\" r=\"3.2\"/><circle cx=\"10\" cy=\"10.5\" r=\".8\"/><path d=\"M10 5v1.6M10 14.4v1.6M4.8 10.5h1.8M13.4 10.5h1.8\"/>"}, {"name": "tax", "body": "<circle cx=\"10\" cy=\"10\" r=\"6.6\"/><path d=\"M7 13l6-6\"/><circle cx=\"7.5\" cy=\"7.5\" r=\"1\"/><circle cx=\"12.5\" cy=\"12.5\" r=\"1\"/>"}, {"name": "exchange", "body": "<path d=\"M3.5 7.5h11.5\"/><path d=\"M11.8 4.2 15 7.5l-3.2 3.3\"/><path d=\"M16.5 12.5H5\"/><path d=\"M8.2 9.2 5 12.5l3.2 3.3\"/>"}, {"name": "send", "body": "<path d=\"M16.8 3.4 9.2 11\"/><path d=\"M16.8 3.4 3.4 8.9l5.3 2.2 2.2 5.3z\"/>"}, {"name": "chat", "body": "<path d=\"M3.5 5.2a1.8 1.8 0 0 1 1.8-1.8h9.4a1.8 1.8 0 0 1 1.8 1.8v6.4a1.8 1.8 0 0 1-1.8 1.8H9.3L5.5 16.6v-3.2h-.2a1.8 1.8 0 0 1-1.8-1.8z\"/><path d=\"M7 8h6M7 10.6h3.5\"/>"}, {"name": "link", "body": "<path d=\"M8.8 11.2a3.3 3.3 0 0 0 4.7 0l2-2a3.3 3.3 0 0 0-4.7-4.7l-1 1\"/><path d=\"M11.2 8.8a3.3 3.3 0 0 0-4.7 0l-2 2a3.3 3.3 0 0 0 4.7 4.7l1-1\"/>"}, {"name": "share", "body": "<circle cx=\"15\" cy=\"5\" r=\"2.2\"/><circle cx=\"5\" cy=\"10\" r=\"2.2\"/><circle cx=\"15\" cy=\"15\" r=\"2.2\"/><path d=\"M7 9 12.9 6M7 11l5.9 3\"/>"}, {"name": "image", "body": "<rect x=\"3\" y=\"4\" width=\"14\" height=\"12\" rx=\"2\"/><circle cx=\"7.2\" cy=\"8\" r=\"1.3\"/><path d=\"M3.5 14.5 8 10.5l3.2 3 2.2-2 3.1 3\"/>"}, {"name": "camera", "body": "<path d=\"M3.5 7.5a2 2 0 0 1 2-2h1.3l1.1-1.7h4.2l1.1 1.7h1.3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H5.5a2 2 0 0 1-2-2z\"/><circle cx=\"10\" cy=\"11\" r=\"3\"/>"}, {"name": "cloud-upload", "body": "<path d=\"M6.3 15.5a3.7 3.7 0 0 1-.5-7.4 5.2 5.2 0 0 1 10 1.4 3.1 3.1 0 0 1 .2 6\"/><path d=\"M10 16.5v-6M7.6 12.6 10 10.2l2.4 2.4\"/>"}, {"name": "play-circle", "body": "<circle cx=\"10\" cy=\"10\" r=\"6.6\"/><path d=\"M8.4 7.2 13 10l-4.6 2.8z\"/>"}, {"name": "bot", "body": "<rect x=\"4\" y=\"7\" width=\"12\" height=\"9.5\" rx=\"2.5\"/><path d=\"M10 3.8v3.2M8.2 4.2a1.1 1.1 0 1 1 1.8 0\"/><circle cx=\"7.8\" cy=\"11.3\" r=\"1\"/><circle cx=\"12.2\" cy=\"11.3\" r=\"1\"/><path d=\"M8 14h4M2 10.5v2.5M18 10.5v2.5\"/>"}, {"name": "cpu", "body": "<rect x=\"6\" y=\"6\" width=\"8\" height=\"8\" rx=\"1.8\"/><rect x=\"8.1\" y=\"8.1\" width=\"3.8\" height=\"3.8\" rx=\".8\"/><path d=\"M8 3.5V6M12 3.5V6M8 14v2.5M12 14v2.5M3.5 8H6M3.5 12H6M14 8h2.5M14 12h2.5\"/>"}, {"name": "magic-wand", "body": "<path d=\"M4 16 14.6 5.4\"/><path d=\"M11.4 4.2 12 6.1l1.9.6-1.9.6-.6 1.9-.6-1.9-1.9-.6 1.9-.6z\"/><path d=\"M15.8 10.4l.5 1.4 1.4.5-1.4.5-.5 1.4-.5-1.4-1.4-.5 1.4-.5z\"/><path d=\"M6.2 4.4l.4 1 1 .4-1 .4-.4 1-.4-1-1-.4 1-.4z\"/>"}, {"name": "workflow", "body": "<rect x=\"3\" y=\"3.5\" width=\"5\" height=\"4.5\" rx=\"1.2\"/><rect x=\"12\" y=\"3.5\" width=\"5\" height=\"4.5\" rx=\"1.2\"/><rect x=\"7.5\" y=\"12\" width=\"5\" height=\"4.5\" rx=\"1.2\"/><path d=\"M5.5 8v1.5a2 2 0 0 0 2 2h5a2 2 0 0 0 2-2V8M10 11.5V12\"/>"}, {"name": "heart", "body": "<path d=\"M10 16.4S3.5 12.7 3.5 8.1A3.3 3.3 0 0 1 10 6.4a3.3 3.3 0 0 1 6.5 1.7c0 4.6-6.5 8.3-6.5 8.3z\"/>"}, {"name": "eye", "body": "<path d=\"M2.8 10s2.8-5 7.2-5 7.2 5 7.2 5-2.8 5-7.2 5-7.2-5-7.2-5z\"/><circle cx=\"10\" cy=\"10\" r=\"2.4\"/>"}, {"name": "layout-dashboard", "body": "<rect x=\"3\" y=\"3.5\" width=\"6.5\" height=\"5.5\" rx=\"1.5\"/><rect x=\"11.5\" y=\"3.5\" width=\"5.5\" height=\"8.5\" rx=\"1.5\"/><rect x=\"3\" y=\"11\" width=\"6.5\" height=\"5.5\" rx=\"1.5\"/><rect x=\"11.5\" y=\"14\" width=\"5.5\" height=\"2.5\" rx=\"1.2\"/>"}, {"name": "bookmark", "body": "<path d=\"M5.5 3.8h9v12.7l-4.5-3-4.5 3z\"/>"}, {"name": "crane", "body": "<path d=\"M3 17.5h14M6 17.5V6h11\"/><path d=\"M6 6 11 3l2 2-2 1\"/><path d=\"M15 10V15M13.5 13h3\"/>"}, {"name": "gear", "body": "<circle cx=\"10\" cy=\"10\" r=\"5.3\"/><circle cx=\"10\" cy=\"10\" r=\"2.1\"/><path d=\"M10 2.8v1.9M10 15.3v1.9M3.6 5.4l1.6 1.1M14.8 13.5l1.6 1.1M3.6 14.6l1.6-1.1M13.2 6.5l1.6-1.1\"/>"}, {"name": "hard-hat", "body": "<path d=\"M4 13.5a6 6 0 0 1 12 0\"/><path d=\"M2.8 13.5h14.4v2.2H2.8z\"/><path d=\"M8 6V3.8h4V6\"/><path d=\"M10 3.8v3\"/>"}, {"name": "warehouse", "body": "<path d=\"M3 17V7.5L10 3l7 4.5V17\"/><path d=\"M5.5 17v-6h9v6\"/><path d=\"M5.5 13.5h9M8 17v-3.5M12 17v-3.5\"/>"}];
   var $ = function (id) { return document.getElementById(id); };
@@ -409,12 +524,109 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
     var ic = PREVIEW.filter(function (i) { return i.name === b.getAttribute('data-name'); })[0]; if (!ic) { return; }
     copy(svg(ic, 24).replace(' aria-hidden="true"', ''), 'Copied "' + ic.name + '" SVG — preview icon');
   });
+  var dlg = $('orderDialog'), form = $('orderForm'), done = $('orderDone'), lastOrder = null;
+  function newOrderId() {
+    var t = Date.now().toString(36).toUpperCase().slice(-6);
+    var r = Math.floor(Math.random() * 46656).toString(36).toUpperCase();
+    while (r.length < 3) { r = '0' + r; }
+    return 'SIP-' + t + '-' + r;
+  }
+  function makeOrder() {
+    var plan = PLANS[$('orderPlan').value] || PLANS.solo;
+    var name = $('orderName').value.trim().replace(/\s+/g, ' ');
+    var buyerEmail = $('orderBuyerEmail').value.trim();
+    var paySel = $('orderPayment');
+    var payment = paySel.options[paySel.selectedIndex].textContent;
+    var note = $('orderNote').value.trim().replace(/\s+/g, ' ');
+    var id = newOrderId();
+    var lines = [
+      'Hi Sarfarazahmad, I want to order SEEF Icons Pro.',
+      '',
+      'Order ID: ' + id,
+      'Plan: ' + plan.name + ' — $' + plan.usd + ' (PKR ' + plan.pkr + ' launch price)',
+      'Name: ' + name,
+      'Email: ' + buyerEmail,
+      'Preferred payment: ' + payment
+    ];
+    if (note) { lines.push('Note: ' + note); }
+    lines.push('', 'Please share the payment details. I understand the full ZIP is delivered manually after payment is confirmed.');
+    var text = lines.join('\n');
+    var subject = 'SEEF Icons Pro order ' + id + ' — ' + plan.name + ' ($' + plan.usd + ')';
+    return {
+      id: id, plan: plan, name: name, buyerEmail: buyerEmail, payment: payment, note: note, text: text, subject: subject,
+      waUrl: 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(text),
+      mailtoUrl: 'mailto:' + NOTIFY_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text)
+    };
+  }
+  function openOrder(planId) {
+    form.reset();
+    if (PLANS[planId]) { $('orderPlan').value = planId; }
+    form.hidden = false; done.hidden = true;
+    if (typeof dlg.showModal === 'function') { if (!dlg.open) { dlg.showModal(); } } else { dlg.setAttribute('open', ''); }
+    document.body.classList.add('od-open');
+    dlg.scrollTop = 0;
+    setTimeout(function () { try { $('orderName').focus(); } catch (e) {} }, 50);
+  }
+  function closeOrder() {
+    if (typeof dlg.close === 'function' && dlg.open) { dlg.close(); } else { dlg.removeAttribute('open'); document.body.classList.remove('od-open'); }
+  }
+  function showDone(mode, order) {
+    form.hidden = true; done.hidden = false;
+    $('doneTitle').textContent = mode === 'email' ? 'Email draft opened — press Send' : 'Almost done — send the message on WhatsApp';
+    $('doneText').textContent = mode === 'email'
+      ? 'Your order details are ready in your email app. Press Send and you will get payment details by email. After payment is confirmed, the full ZIP is delivered to you manually on WhatsApp or email.'
+      : 'WhatsApp opened with your order details. Press Send; payment details will arrive in the same chat. After payment is confirmed, the full ZIP is delivered to you manually on WhatsApp or email.';
+    $('orderRecap').textContent = order.id + ' · ' + order.plan.name + ' — $' + order.plan.usd + ' · ' + order.payment;
+    $('doneWa').href = order.waUrl;
+    $('doneEmail').href = order.mailtoUrl;
+    dlg.scrollTop = 0;
+  }
+  function emailCopy(order) {
+    if (!EMAIL_ACCESS_KEY || !window.fetch) { return; }
+    var payload = {
+      access_key: EMAIL_ACCESS_KEY,
+      subject: 'New order ' + order.id + ' — SEEF Icons Pro ' + order.plan.name + ' ($' + order.plan.usd + ')',
+      from_name: 'SEEF Icons Pro order form',
+      name: order.name,
+      email: order.buyerEmail,
+      order_id: order.id,
+      plan: order.plan.name + ' — $' + order.plan.usd + ' (PKR ' + order.plan.pkr + ' launch)',
+      payment_method: order.payment,
+      note: order.note || '—',
+      message: order.text,
+      botcheck: ''
+    };
+    try {
+      fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(payload), keepalive: true }).catch(function () {});
+    } catch (e) {}
+  }
+  $('orderClose').addEventListener('click', closeOrder);
+  $('doneClose').addEventListener('click', closeOrder);
+  dlg.addEventListener('close', function () { document.body.classList.remove('od-open'); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) { closeOrder(); } });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if ($('orderWebsite').value) { return; }
+    if (!form.reportValidity()) { return; }
+    if (!$('orderName').value.trim()) { $('orderName').focus(); return; }
+    lastOrder = makeOrder();
+    emailCopy(lastOrder);
+    var opened = window.open(lastOrder.waUrl, '_blank');
+    if (opened) { try { opened.opener = null; } catch (err) {} }
+    showDone('whatsapp', lastOrder);
+  });
+  $('orderEmailBtn').addEventListener('click', function () {
+    if ($('orderWebsite').value) { return; }
+    if (!form.reportValidity()) { return; }
+    lastOrder = makeOrder();
+    showDone('email', lastOrder);
+    window.location.href = lastOrder.mailtoUrl;
+  });
   Array.prototype.forEach.call(document.querySelectorAll('[data-plan]'), function (b) {
     b.addEventListener('click', function () {
       var plan = b.getAttribute('data-plan');
       if (CHECKOUT[plan]) { window.location.href = CHECKOUT[plan]; return; }
-      toast('Checkout is being connected — opening GitHub to order via message.');
-      setTimeout(function () { window.open(ORDER_URL, '_blank', 'noopener'); }, 700);
+      openOrder(plan);
     });
   });
 })();
