@@ -59,6 +59,8 @@ button,input,select{font:inherit;color:inherit}
 .nav .links a{padding:7px 11px;border-radius:9px;text-decoration:none;font-size:13.5px;font-weight:550;color:var(--ink-2)}
 .nav .links a:hover{background:var(--inset);color:var(--ink)}
 .nav .links a.gh{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line-2);background:var(--surface);box-shadow:var(--sh);margin-left:6px}
+.nav .links a.pro-link{display:inline-flex;align-items:center;gap:5px;background:linear-gradient(135deg,#2B7FFF,#7C3AED);color:#fff;margin-left:6px;font-weight:650;padding:7px 12px}
+.nav .links a.pro-link:hover{opacity:.92;color:#fff;background:linear-gradient(135deg,#2B7FFF,#7C3AED)}
 @media(max-width:640px){.nav .links a:not(.gh){display:none}.logo small{display:none}}
 /* hero */
 .hero{padding:58px 0 20px;text-align:center;position:relative;overflow:hidden}
@@ -163,6 +165,17 @@ footer a{color:var(--ink-2);text-decoration:none;font-weight:550}
 footer a:hover{text-decoration:underline}
 footer .small{font-size:12px;color:var(--muted);margin-top:12px;line-height:1.6}
 footer .small strong{color:var(--ink-2)}
+/* pro upsell banner */
+.pro-banner{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin:0 0 18px;padding:20px 24px;border-radius:18px;background:radial-gradient(600px 240px at 92% 0%,rgba(43,127,255,.34),transparent 65%),linear-gradient(135deg,#0A0A0D,#14141D);color:#FAFAFA;box-shadow:var(--sh-lg);position:relative;overflow:hidden}
+.pro-banner:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);background-size:20px 20px;mask-image:linear-gradient(90deg,#000 0%,transparent 70%);pointer-events:none}
+.pro-banner .pb-text{position:relative;flex:1 1 320px;min-width:0}
+.pro-banner .pb-badge{display:inline-flex;align-items:center;gap:6px;font-size:10.5px;font-weight:750;letter-spacing:.09em;text-transform:uppercase;background:linear-gradient(135deg,#2B7FFF,#7C3AED);padding:4px 9px;border-radius:6px;margin-bottom:9px}
+.pro-banner h3{margin:0 0 4px;font-size:clamp(17px,2vw,21px);letter-spacing:-.02em;font-weight:740;color:#fff}
+.pro-banner p{margin:0;font-size:13px;color:#B8B8C4;line-height:1.5}
+.pro-banner .btn{position:relative;flex:0 0 auto}
+.pro-banner .btn.white{background:#FAFAFA;color:#18181B;box-shadow:var(--sh)}
+.pro-banner .btn.white:hover{background:#E4E4E7}
+@media(max-width:640px){.pro-banner{padding:18px}.nav .links a.pro-link{padding:6px 9px;font-size:12px}}
 /* toast */
 .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:10px 16px;border-radius:11px;font-size:13px;font-weight:550;box-shadow:var(--sh-lg);opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:60;white-space:nowrap}
 .toast.show{opacity:1;transform:translate(-50%,0)}
@@ -186,6 +199,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
       <a href="#icons">Browse icons</a>
       <a href="#usage">Usage</a>
       <a href="#why">Why</a>
+      <a class="pro-link" href="pro/">Pro <span aria-hidden="true">✦</span></a>
       <a class="gh" href="https://github.com/sarfaraz-ahmad-sa/seeficons" target="_blank" rel="noopener" aria-label="View source on GitHub">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2.17c-3.2.7-3.88-1.36-3.88-1.36-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.78 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.07.78 2.15v3.2c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
         <span>GitHub</span>
@@ -203,6 +217,14 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
   </section>
 
   <section class="wrap gallery" id="icons">
+    <div class="pro-banner">
+      <div class="pb-text">
+        <span class="pb-badge">New · SEEF Icons Pro</span>
+        <h3>Need more? Meet the Pro pack — 112 brand-new icons.</h3>
+        <p>9 categories: arrows, analytics, commerce, finance, communication, media, AI, interface &amp; industry. SVG, sprite, CSS masks and React. One-time payment from $19.</p>
+      </div>
+      <a class="btn white" href="pro/">Explore SEEF Icons Pro →</a>
+    </div>
     <div class="controls">
       <div class="row-top">
         <div class="search-box">
@@ -267,7 +289,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
         SEEF Icons — 66 free line icons
       </div>
       <div>
-        <a href="https://github.com/sarfaraz-ahmad-sa/seeficons" target="_blank" rel="noopener">Source on GitHub</a> · <a href="https://github.com/sarfaraz-ahmad-sa" target="_blank" rel="noopener">Sarfarazahmad</a> · <a href="https://sarfaraz-ahmad-sa.github.io/seefops-crm/" target="_blank" rel="noopener">SEEF Ops CRM</a>
+        <a href="pro/">SEEF Icons Pro</a> · <a href="https://github.com/sarfaraz-ahmad-sa/seeficons" target="_blank" rel="noopener">Source on GitHub</a> · <a href="https://github.com/sarfaraz-ahmad-sa" target="_blank" rel="noopener">Sarfarazahmad</a> · <a href="https://sarfaraz-ahmad-sa.github.io/seefops-crm/" target="_blank" rel="noopener">SEEF Ops CRM</a>
       </div>
     </div>
     <div class="small">

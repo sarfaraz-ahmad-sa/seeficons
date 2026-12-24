@@ -16,6 +16,9 @@
 
 </div>
 
+> **✨ New: SEEF Icons Pro** — 112 brand-new original icons across 9 categories, with SVG, sprite, CSS masks and a React component. Commercial licence, one-time payment from $19.
+> **→ [Explore SEEF Icons Pro](https://sarfaraz-ahmad-sa.github.io/seeficons/pro/)**
+
 ## What is SEEF Icons?
 
 SEEF Icons is a free set of **66 line icons** designed on a single **20×20 grid** with one consistent **1.5px stroke**, round caps and no fills. They take the colour of their context through `currentColor`, so they look right in any menu, toolbar, card or status chip.
